@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style type="text/css">
+form{
+border: 2px solid black;
+border-radius: 10px;
+width: 400px;
+margin-top: 100px;
+height: 500px;
+margin-left: 500px;
+}
+label{
+font-size: 25px;
+margin-left: 20px;
+margin-top: 30px;
+}
+.sub{
+font-size: 20px;
+margin-top: 40px;
+width: 150px;
+margin-left: 120px;
+border-radius: 20px
+}
+</style>
+</head>
+<body>
+	<form action="addbook" method="post"><br>
+		<label>Book id:</label> 
+		<input type="number" name="id" placeholder="enter book id" required><br><br>
+		<label>Book Name:</label> 
+		<input type="text" name="name" placeholder="enter book name" required><br><br>
+		<label>Author Name:</label> 
+		<input type="text" name="aname" placeholder="enter author name"><br><br>
+		<label>Genre:</label> 
+		<input type="text" name="genre" placeholder="enter genre"><br><br>
+		<label>Language:</label> 
+		<input type="text" name="lang" placeholder="chose the language"><br><br>
+		<label>Cost: </label> 
+		<input type="number" name="cost" placeholder="enter the price"><br><br>
+		
+		<input type="submit" value="Add Book" class="sub">
+	</form>
+</body>
+</html>
